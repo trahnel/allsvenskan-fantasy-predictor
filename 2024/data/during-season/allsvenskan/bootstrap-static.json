@@ -1696,7 +1696,7 @@
       "release_time": null,
       "average_entry_score": 38,
       "finished": true,
-      "data_checked": false,
+      "data_checked": true,
       "highest_scoring_entry": 1064,
       "deadline_time_epoch": 1795960500,
       "deadline_time_game_offset": 0,
